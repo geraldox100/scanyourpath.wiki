@@ -1,5 +1,3 @@
 Welcome to the ScanYourPath wiki! 
 
-[How to search classes with specific name](https://github.com/geraldox100/scanyourpath/wiki/How-to-search-classes-with-specific-name)
-
-[How to search methods with specific name](https://github.com/geraldox100/scanyourpath/wiki/How-to-search-methods-with-specific-name)
+I will try to provide some searches examples. I you have any suggestions or request, just send me an email :)
