@@ -1,4 +1,6 @@
     Scanner scan = new Scanner();
+
+
     Set<Class<?>> classes = scan.allClasses(namedWith("Class")).anyWhere();
 
 or
